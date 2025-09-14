@@ -1,0 +1,4 @@
+## This file should have training data in following format:
+you: how are you?
+me: I am good
+me: what about you?
